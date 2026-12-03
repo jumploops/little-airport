@@ -1,0 +1,11 @@
+# app.js
+
+Browser application controller and views for airport jobs, demonstration, building, delivery, hangar, collectible details, adult gate and parent observations. Depends on missions.js, session.js, progress.js and art.js. Retains the little-airfield-v1 localStorage key and upgrades valid original data in memory; malformed original data is retained for export and never overwritten until explicit reset. Session and reward state save together. Controls support whole-word device speech, fixed per-session shuffled letters, repeated-tap guard, automatic help after mistakes, idle help invitation, pause/background interruption and modal keyboard containment. Parent view summarizes per-word supported practice, escaped notes, recent events and JSON export. The adult gate is convenience only. No independent reading claims, account, microphone, backend or curriculum engine. Actual Safari audio and visual layout require browser/device QA.
+
+The catalog now has 54 words. Home and hangar use six area buttons, narrated navigation, and pages of at most six cards. Completing a job selects its collectible page. Parent summaries collapse by area. Word-model markup carries character count/index for highlighting and supports four-letter layouts.
+
+Uses audio.js and phonics.js for automatic pre-build sound-group, whole-word demonstration and synchronized highlights. Printed model letters and building choices play only their context-dependent sound; Hear sounds replays the model without resetting progress. Pause/navigation cancel playback and release interaction locks. Incomplete playback shows a retry message. Sound-model completion status is recorded; names/demonstrations never imply independent reading. Parent view attributes local Phonicademy clips and Andika font.
+
+Parent guidance describes automatic highlighting after four incorrect attempts at the current position. Manual Help is immediate.
+
+Completion is coordinated by completion.js. While finishing, the build view and full tiles remain visible, answer/replay/help actions are disabled, and only pause/exit/navigation/mute are allowed. Sequence completion renders ready without preempting final sound/word. Pause/background/exit cancel; resume/reload restarts the short sequence. Mute skips it; failures show a saved-word notice. Finishing state is saved before audio starts.

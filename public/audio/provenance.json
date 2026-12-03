@@ -1,0 +1,191 @@
+{
+  "provider": "Phonicademy",
+  "license": "https://phonicademy.com/audio-license",
+  "licenseVersion": "2.1 (2026-11-05)",
+  "retrieved": "2026-11-14",
+  "files": [
+    {
+      "id": "a",
+      "bytes": 18016,
+      "sha256": "5fd82ac047065140dd29bd77dcc94ccaf7e1f80659b93cbccd739c0d845e0d32",
+      "source": "https://phonicademy.com/phonemes/a"
+    },
+    {
+      "id": "b",
+      "bytes": 22251,
+      "sha256": "a79ca89c251716829f87f1a0258b0425b869fcd73ca1968d101b1ad9b57856d9",
+      "source": "https://phonicademy.com/phonemes/b"
+    },
+    {
+      "id": "c",
+      "bytes": 27267,
+      "sha256": "7651cbb039214c19218d6eb9a28e395ceb6bebb3cf64ccb2714e6a28da1bf7ee",
+      "source": "https://phonicademy.com/phonemes/c"
+    },
+    {
+      "id": "d",
+      "bytes": 20998,
+      "sha256": "a92c0998b9178fbda65017dc8618e219645675f53953a2048453467d67fb058f",
+      "source": "https://phonicademy.com/phonemes/d"
+    },
+    {
+      "id": "e",
+      "bytes": 17180,
+      "sha256": "1b10faae7857e0b7d04e2411697161ba06f53f7b7d0fd36702cf7975055f7014",
+      "source": "https://phonicademy.com/phonemes/e"
+    },
+    {
+      "id": "f",
+      "bytes": 16818,
+      "sha256": "34234270e25baa650925579ecd95c1bf1436672b8c45a7cabe44b459008f32c7",
+      "source": "https://phonicademy.com/phonemes/f"
+    },
+    {
+      "id": "g",
+      "bytes": 21415,
+      "sha256": "dad4e40b8d8408ae5fa0d2a203e20e5fb55dd7d64fceefe304ac0d8c054a51be",
+      "source": "https://phonicademy.com/phonemes/g"
+    },
+    {
+      "id": "h",
+      "bytes": 33536,
+      "sha256": "c0e6cf19d7c6c1f23c378525c5459f0195142e15cbe77dd9f4304b04033dba90",
+      "source": "https://phonicademy.com/phonemes/h"
+    },
+    {
+      "id": "i",
+      "bytes": 17180,
+      "sha256": "a3b340988d58b36e2a2fc50bcc77898ef5522bc207c93bbbbcbc0f683be432e4",
+      "source": "https://phonicademy.com/phonemes/i"
+    },
+    {
+      "id": "j",
+      "bytes": 26431,
+      "sha256": "4d4c29a83a81c9c171459756530e3dd2bcee49e0d9102b30da541548260506e4",
+      "source": "https://phonicademy.com/phonemes/j"
+    },
+    {
+      "id": "k",
+      "bytes": 27267,
+      "sha256": "7651cbb039214c19218d6eb9a28e395ceb6bebb3cf64ccb2714e6a28da1bf7ee",
+      "source": "https://phonicademy.com/phonemes/k"
+    },
+    {
+      "id": "l",
+      "bytes": 10911,
+      "sha256": "ded2c42da754336ef30ea27020b4f3bb316d23edf76736bbbce2318ae554dd5f",
+      "source": "https://phonicademy.com/phonemes/l"
+    },
+    {
+      "id": "m",
+      "bytes": 17180,
+      "sha256": "a8cd12dd485dc0f343564618a6ffd1d29074612dbe7eed1e494c37eee6df1571",
+      "source": "https://phonicademy.com/phonemes/m"
+    },
+    {
+      "id": "n",
+      "bytes": 17180,
+      "sha256": "5e0fbe31c95c6ece22078f09e22d5a41f4a23f2e962b11135bb178f998bb3419",
+      "source": "https://phonicademy.com/phonemes/n"
+    },
+    {
+      "id": "o",
+      "bytes": 17180,
+      "sha256": "d6e8d04973f4d908df361887cba3bbb23a286fb6670d6598331533a27ce84a3c",
+      "source": "https://phonicademy.com/phonemes/o"
+    },
+    {
+      "id": "p",
+      "bytes": 23505,
+      "sha256": "2c3191cf0401d16fabb6cd96ad3626788633cc8e77294afa08674fa19721d9f1",
+      "source": "https://phonicademy.com/phonemes/p"
+    },
+    {
+      "id": "r",
+      "bytes": 17180,
+      "sha256": "fce0dcd721fd926d4dd9be4a856e999a17b6824c670871f5a37d0ff98b2d8410",
+      "source": "https://phonicademy.com/phonemes/r"
+    },
+    {
+      "id": "s",
+      "bytes": 19326,
+      "sha256": "53559d2f32152f80b21eeeadf0339c36773553a587d49814065ebaf47ce63324",
+      "source": "https://phonicademy.com/phonemes/s"
+    },
+    {
+      "id": "t",
+      "bytes": 27267,
+      "sha256": "abbf1c1126b8486ea38558a2579df211067528793d6b1797ca57753f7d0801a6",
+      "source": "https://phonicademy.com/phonemes/t"
+    },
+    {
+      "id": "u",
+      "bytes": 17180,
+      "sha256": "ddd822c3d5742617fe7b377ae99a6391878e4a7600a620572aeea60601dd5486",
+      "source": "https://phonicademy.com/phonemes/u"
+    },
+    {
+      "id": "v",
+      "bytes": 22251,
+      "sha256": "2ce5146c5f40e426f33939bf0350446ca1b1fa1b159234539a367d1231d39c7f",
+      "source": "https://phonicademy.com/phonemes/v"
+    },
+    {
+      "id": "w",
+      "bytes": 23087,
+      "sha256": "6a4b14d21d62826ad0b0118424a23d24e42973a18d3d196f4861dcb09cc3b096",
+      "source": "https://phonicademy.com/phonemes/w"
+    },
+    {
+      "id": "x",
+      "bytes": 20524,
+      "sha256": "ac6c57fc3cb08d87af5b510c32ab3261d6ec201d50420ebaca4d5d26fec3ce6a",
+      "source": "https://phonicademy.com/phonemes/x"
+    },
+    {
+      "id": "z",
+      "bytes": 20162,
+      "sha256": "66b3e39f55cd53dbe46cc779543a0f3c7df2b3f9af302d26d97dd355920e08dd",
+      "source": "https://phonicademy.com/phonemes/z"
+    },
+    {
+      "id": "oo",
+      "bytes": 17180,
+      "sha256": "a9d2323923f91a7881164bc8166cb0b0f929634e43680b96b4daaf3be243e4dc",
+      "source": "https://phonicademy.com/phonemes/oo"
+    },
+    {
+      "id": "oo-book",
+      "bytes": 17180,
+      "sha256": "467a3ea07342a0309558c6882184b946d90c9e601e6a231b8ce9d52ebace0a36",
+      "source": "https://phonicademy.com/phonemes/oo-book"
+    },
+    {
+      "id": "oa",
+      "bytes": 17180,
+      "sha256": "1aa36e467ebb970ea2dbee435a529ea2e5800c7a05935b6aedcf1e5f553bff4a",
+      "source": "https://phonicademy.com/phonemes/oa"
+    },
+    {
+      "id": "ee",
+      "bytes": 17180,
+      "sha256": "fad5f25aaaa0b2d8a039e447c7ad3d0144a439a52521d6494ac8960b3b77eb35",
+      "source": "https://phonicademy.com/phonemes/ee"
+    },
+    {
+      "id": "aw",
+      "bytes": 15926,
+      "sha256": "17e7a20802b1103b26acfbdc3581f4c628f850dc27c34d82d2bd739c6c5c0d0e",
+      "source": "https://phonicademy.com/phonemes/aw"
+    },
+    {
+      "id": "p-single",
+      "bytes": 30914,
+      "sha256": "728adc9418fa62fecca4c83a60a6cad1a334a1c081852ad3d3086e06d424f1cc",
+      "source": "https://phonicademy.com/phonemes/p",
+      "derivedFrom": "p.mp3",
+      "edit": "First 0.35 seconds, converted to PCM WAV; includes first of three separated bursts. Original retained.",
+      "edited": "2026-11-15"
+    }
+  ]
+}

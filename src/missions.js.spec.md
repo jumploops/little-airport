@@ -1,0 +1,3 @@
+# missions.js
+
+Exports the 54-job MISSIONS catalog, six ZONES, REWARDS, getMission, getReward and catalogPage. Fifty new distinct three/four-letter words are grouped into crew kit, airport café, garden, ground crew and rest lounge. Original four mission versions and five collectible records are preserved; each added job has an immutable version ID, story narration, zone, illustration cue and unique stamp reward. catalogPage clamps indices and returns six items per page by default. All targets remain modeled supported practice, not a curriculum or assessment. Covered by catalog and progress tests.

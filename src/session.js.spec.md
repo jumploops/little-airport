@@ -1,0 +1,7 @@
+# session.js
+
+Pure mission state machine. Exports newSession, act, validSession, missionFor, letterBank and legacy VERSION/WORD constants. Sessions pin mission ID/version and a seeded letter-bank order. Events carry exact target, alternatives, mission version, response, position, first attempt and support; every attempt is practice with prior answer exposure. Duplicate IDs and out-of-stage actions are ignored. Four errors at the current letter position highlight the answer; correct placement resets the error count and manual Help remains immediate; completion requires all letters. The original map-mission-v1 shape remains valid and retains its original event versions. Depends on missions.js; covered by session and progress tests.
+
+letterBank now excludes first-occurrence word order deterministically (including duplicate-letter words). bankFor applies the same correction when presenting old sessions; future events record the actual corrected alternatives. The sound-model action records audio version and completion/failure as supported exposure without advancing or awarding a reward.
+
+The last correct letter now persists stage finishing. Answers and delivery are rejected there. finish-audio records a completion-playback outcome and advances to ready exactly once; only later delivery awards a reward. Validation accepts complete words at finishing and preserves existing ready saves.
